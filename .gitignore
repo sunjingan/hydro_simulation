@@ -1,0 +1,47 @@
+# Build products
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.o
+*.a
+*.so
+*.dylib
+*.mod
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Simulation outputs and generated event folders
+EVENT_RESULTS_*/
+event_*/
+hydro_results*/
+ipglasma_results*/
+kompost_results*/
+photon_results*/
+spin_results*/
+spvn_results*/
+UrQMDev_*/
+*.h5
+*.hdf5
+*.root
+*.vtk
+*.out
+run.log
+run.err
+job.log
+job.err
+
+# Local archives and checkpoints
+*.tar
+*.tar.gz
+*.tgz
+
+# OS/editor noise
+.DS_Store
+*.swp
